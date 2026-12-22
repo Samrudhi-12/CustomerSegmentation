@@ -1,0 +1,14 @@
+{
+  "rows": 440,
+  "algorithm": "K-Means",
+  "k": 2,
+  "silhouette": 0.2903284869973543,
+  "davies_bouldin": 1.3515015862249282,
+  "cluster_sizes": {
+    "1": 252,
+    "2": 188
+  },
+  "pca_explained_variance": 0.7127266893428759,
+  "kmeans_stability_ari_median": 0.9728437413465905,
+  "random_seed": 42
+}
